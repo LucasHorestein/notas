@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content" />
+    <meta name="theme-color" content="#e9eeec" />
+    <meta name="description" content="Tus notas y tareas, ordenadas en carpetas." />
+    <link rel="icon" href="/notas/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/notas/apple-touch-icon.png" />
+    <title>Notas</title>
+    <script>
+      // Antes del primer pintado, para evitar un destello del tema equivocado.
+      try {
+        var t = localStorage.getItem('theme') || 'system'
+        var dark = t === 'dark' || (t === 'system' && matchMedia('(prefers-color-scheme: dark)').matches)
+        document.documentElement.dataset.theme = dark ? 'dark' : 'light'
+      } catch (e) {}
+    </script>
+    <script type="module" crossorigin src="/notas/assets/index-CbNJPESt.js"></script>
+    <link rel="stylesheet" crossorigin href="/notas/assets/index-DHSEWhzQ.css">
+  <link rel="manifest" href="/notas/manifest.webmanifest"><script id="vite-plugin-pwa:register-sw" src="/notas/registerSW.js" defer></script></head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
